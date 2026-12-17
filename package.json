@@ -1,0 +1,44 @@
+{
+  "name": "simple-qr-generator",
+  "version": "1.0.0",
+  "description": "Small CLI and library for making QR codes as PNG, SVG or terminal output",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "bin": {
+    "qr-gen": "./bin/qr-gen.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "qr",
+    "qrcode",
+    "qr-code",
+    "cli",
+    "png",
+    "svg"
+  ],
+  "author": "Maverick Barona (https://github.com/mavstronaut)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mavstronaut/simple-qr-generator.git"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "jsqr": "^1.4.0",
+    "pngjs": "^7.0.0"
+  }
+}
